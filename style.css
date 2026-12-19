@@ -18,7 +18,7 @@ body {
     justify-content: space-between;
     gap: 20px;
 }
-.brand-color {color: rgb(117, 66, 204);}
+.brand-color {color: rgb(95, 4, 254);}
 a {
     color: inherit;
     text-decoration: none;
@@ -34,8 +34,8 @@ a {
     width: 36px;
     padding: 7px;
     margin-right: 10px;
-    background-color: rgb(117, 66, 204);
-    border-radius: 8px;
+    background-color: rgb(92, 7, 239);
+    border-radius: 12px;
 }
 .nav .row {gap: 6px;}
 .nav-group {text-align: center;}
@@ -56,21 +56,21 @@ a {
     position: relative;
     border: 1px solid lightgray;
     padding: 15px;
-    border-radius: 15px;
+    border-radius: 32px;
 }
 .drone-photo img {
     width: 100%;
     display: block;
-    border-radius: 10px;
+    border-radius: 20px;
 }
 .discount {
     position: absolute;
     top: 30px;
     left: 30px;
     padding: 4px 10px;
-    background-color: rgb(117, 66, 204);
+    background-color: rgb(92, 4, 245);
     color: white;
-    border-radius: 10px;
+    border-radius: 20px;
     font-size: 14px;
 }
 .details {
@@ -81,9 +81,9 @@ a {
 .tags span {
     display: inline-block;
     padding: 3px 8px;
-    background-color: rgb(142, 100, 210);
+    background-color: rgb(106, 21, 241);
     color: white;
-    border-radius: 10px;
+    border-radius: 20px;
     font-size: 13px;
     margin-bottom: 6px;
 }
@@ -106,15 +106,15 @@ a {
     color: firebrick;
     background-color: mistyrose;
     padding: 5px;
-    border-radius: 8px;
+    border-radius: 20px;
 }
 .action-button {
     text-align: center;
     padding: 12px 18px;
     margin-top: 15px;
     color: white;
-    background-color: rgb(117, 66, 204);
-    border-radius: 20px;
+    background-color: rgb(106, 21, 241);
+    border-radius: 35px;
     font-weight: bold;
 }
 .action-button img {
@@ -144,7 +144,7 @@ a {
     background-color: white;
     border: 1px solid lightgray;
     padding: 20px;
-    border-radius: 15px;
+    border-radius: 30px;
 }
 .feature-card {
     width: 300px;
@@ -154,7 +154,7 @@ a {
     width: 45px;
     padding: 8px;
     background-color: aliceblue;
-    border-radius: 10px;
+    border-radius: 16px;
     margin-bottom: 10px;
 }
 .feature-card h3, .product-card h3 {
@@ -162,16 +162,14 @@ a {
     margin: 8px 0;
 }
 .feature-card h2 {
-    color: rgb(117, 66, 204);
-    margin-top: 20px;
-    border-top: 1px solid gainsboro;
-    padding-top: 12px;
+    color:  rgb(106, 21, 241);
+    margin-top: 32px;
 }
 .creator {
-    background-color: rgb(117, 66, 204);
+    background-color:  rgb(106, 21, 241);
     color: white;
     margin-top: 35px;
-    border-radius: 15px;
+    border-radius: 30px;
     padding: 25px;
     align-items: center;
 }
@@ -204,7 +202,7 @@ a {
 }
 .bar span {
     display: block;
-    background-color: rgb(246, 179, 0);
+    background-color: rgb(210, 155, 3);
     height: 10px;
     border-radius: 5px;
 }
@@ -222,7 +220,7 @@ a {
 }
 .align-left {float: left;}
 .verified {
-    color: rgb(117, 66, 204);
+    color:  rgb(106, 21, 241);
     font-size: 14px;
 }
 .more {
@@ -241,7 +239,7 @@ a {
 }
 .product-card img {
     width: 100%;
-    border-radius: 10px;
+    border-radius: 18px;
 }
 .product-card .row {
     align-items: center;
@@ -255,7 +253,7 @@ a {
 }
 
 .footer-section {
-    background-color: rgb(26, 32, 51);
+    background-color: rgb(32, 42, 73);
     color: white;
     padding: 40px 0;
 }
@@ -273,7 +271,6 @@ a {
     margin-right: 7px;
 }
 .footer-bottom {
-    border-top: 1px solid gray;
     padding-top: 20px;
     margin-top: 30px;
     font-size: 14px;
@@ -284,5 +281,5 @@ a {
     height: 30px;
     padding: 7px;
     margin-right: 10px;
-    border-radius: 5px;
+    border-radius: 10px;
 }
