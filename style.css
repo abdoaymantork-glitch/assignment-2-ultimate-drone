@@ -18,7 +18,7 @@ body {
     justify-content: space-between;
     gap: 20px;
 }
-.brand-color {color: rgb(95, 4, 254);}
+.brand-color {color: blueviolet;}
 a {
     color: inherit;
     text-decoration: none;
@@ -34,7 +34,7 @@ a {
     width: 36px;
     padding: 7px;
     margin-right: 10px;
-    background-color: rgb(92, 7, 239);
+    background-color: blueviolet;
     border-radius: 12px;
 }
 .nav .row {gap: 6px;}
@@ -68,7 +68,7 @@ a {
     top: 30px;
     left: 30px;
     padding: 4px 10px;
-    background-color: rgb(92, 4, 245);
+    background-color:blueviolet;
     color: white;
     border-radius: 20px;
     font-size: 14px;
@@ -81,7 +81,7 @@ a {
 .tags span {
     display: inline-block;
     padding: 3px 8px;
-    background-color: rgb(106, 21, 241);
+    background-color:blueviolet;
     color: white;
     border-radius: 20px;
     font-size: 13px;
@@ -113,7 +113,7 @@ a {
     padding: 12px 18px;
     margin-top: 15px;
     color: white;
-    background-color: rgb(106, 21, 241);
+    background-color: blueviolet;
     border-radius: 35px;
     font-weight: bold;
 }
@@ -162,11 +162,11 @@ a {
     margin: 8px 0;
 }
 .feature-card h2 {
-    color:  rgb(106, 21, 241);
+    color: blueviolet;
     margin-top: 32px;
 }
 .creator {
-    background-color:  rgb(106, 21, 241);
+    background-color: blueviolet;
     color: white;
     margin-top: 35px;
     border-radius: 30px;
@@ -184,13 +184,12 @@ a {
     font-size: 14px;
 }
 .rating h2 {font-size: 45px;}
-.stars {color: rgb(246, 179, 0);}
+.stars {color: rgb(206, 151, 0);}
 .rating .stars {font-size: 25px;}
 .rating-list {
     text-align: left;
     line-height: 2.5;
     margin: 20px 0;
-    border-bottom: 1px solid silver;
     padding-bottom: 12px;
 }
 .bar {
@@ -202,7 +201,7 @@ a {
 }
 .bar span {
     display: block;
-    background-color: rgb(210, 155, 3);
+    background-color: rgb(207, 152, 0);
     height: 10px;
     border-radius: 5px;
 }
@@ -220,7 +219,7 @@ a {
 }
 .align-left {float: left;}
 .verified {
-    color:  rgb(106, 21, 241);
+    color: blueviolet;
     font-size: 14px;
 }
 .more {
@@ -253,7 +252,7 @@ a {
 }
 
 .footer-section {
-    background-color: rgb(32, 42, 73);
+    background-color: rgb(26, 32, 51);
     color: white;
     padding: 40px 0;
 }
